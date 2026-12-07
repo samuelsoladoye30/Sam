@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pandora</title>
+<style>
+body {
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 25vh;
+}
+h1 {
+  font-size: 55px;
+  letter-spacing: 5px;
+}
+h2 {
+  color: #ff8bab;
+  font-size: 38px;
+}
+</style>
+</head>
+<body>
+<h1>PANDORA</h1>
+<h2>I GOT YOU! 😂</h2>
+<p>You've officially been pranked! 😉</p>
+</body>
+</html>
